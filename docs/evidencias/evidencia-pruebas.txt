@@ -1,0 +1,161 @@
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: ID: Nombre: Telefono: Cliente registrado.
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: ID: Nombre: Telefono: Especialidad: Barbero registrado.
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: Cliente: 1 - Ana | Telefono: 3001234567
+Barbero: 1 - Luis | Especialidad: Corte
+1 - Corte clasico | $20000 COP | 30 minutos
+2 - Degradado | $25000 COP | 45 minutos
+3 - Barba | $15000 COP | 20 minutos
+ID cita: ID cliente: ID barbero: ID servicio: Fecha y hora (AAAA-MM-DD HH:mm): Cita 1 | Cliente: Ana | Barbero: Luis | Servicio: Corte clasico | Fecha: 2099-01-01 | Hora: 10:00 | Estado: Agendada
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: Cliente: 1 - Ana | Telefono: 3001234567
+Barbero: 1 - Luis | Especialidad: Corte
+1 - Corte clasico | $20000 COP | 30 minutos
+2 - Degradado | $25000 COP | 45 minutos
+3 - Barba | $15000 COP | 20 minutos
+ID cita: ID cliente: ID barbero: ID servicio: Fecha y hora (AAAA-MM-DD HH:mm): Fecha invalida. Use AAAA-MM-DD HH:mm.
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: Cliente: 1 - Ana | Telefono: 3001234567
+Barbero: 1 - Luis | Especialidad: Corte
+1 - Corte clasico | $20000 COP | 30 minutos
+2 - Degradado | $25000 COP | 45 minutos
+3 - Barba | $15000 COP | 20 minutos
+ID cita: ID cliente: ID barbero: ID servicio: Fecha y hora (AAAA-MM-DD HH:mm): Cita 2 | Cliente: Ana | Barbero: Luis | Servicio: Corte clasico | Fecha: 2099-01-01 | Hora: 10:30 | Estado: Agendada
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: Cliente: 1 - Ana | Telefono: 3001234567
+Barbero: 1 - Luis | Especialidad: Corte
+1 - Corte clasico | $20000 COP | 30 minutos
+2 - Degradado | $25000 COP | 45 minutos
+3 - Barba | $15000 COP | 20 minutos
+ID cita: ID cliente: ID barbero: ID servicio: Fecha y hora (AAAA-MM-DD HH:mm): Error: El barbero tiene una cita en ese horario.
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: ID cita: Fecha y hora (AAAA-MM-DD HH:mm): Error: Cita no encontrada.
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: ID cita: Cita cancelada.
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: Citas activas: 1
+Ingresos estimados: $20000 COP
+
+===== AGENDA BARBERIA =====
+1. Registrar cliente
+2. Registrar barbero
+3. Listar clientes
+4. Listar barberos
+5. Listar servicios
+6. Agendar cita
+7. Listar citas
+8. Reprogramar cita
+9. Cancelar cita
+10. Reporte
+0. Salir
+Opcion: Hasta pronto.
